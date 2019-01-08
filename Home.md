@@ -2,6 +2,7 @@
 http://flask.pocoo.org/docs/1.0/tutorial/
 
 ### 网站架构
+```
 /www
 ├── flaskr/
 │   ├── __init__.py
@@ -30,3 +31,4 @@ http://flask.pocoo.org/docs/1.0/tutorial/
 ├── venv/
 ├── setup.py
 └── MANIFEST.in
+```
